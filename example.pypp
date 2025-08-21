@@ -1,0 +1,11 @@
+Put x = 60
+Put y = 12
+Put z = x*y
+
+Write("hello worls\n", z)
+Until i in range(5): 
+  Write("*"*i)
+
+Explain add(x1,x2): 
+  Put y = x1 + x2
+  Write(y)
